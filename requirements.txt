@@ -1,0 +1,29 @@
+# Core Data Science
+pandas
+numpy
+scipy
+
+# Machine Learning
+scikit-learn
+imbalanced-learn
+
+# Interpretability
+shap
+lime
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Jupyter
+jupyter
+notebook
+ipykernel
+ipywidgets
+
+# Utilities
+joblib
+tqdm
+python-dotenv
+kaleido
